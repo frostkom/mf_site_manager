@@ -2,40 +2,40 @@
 
 class mf_site_manager
 {
-	var $arr_core = [];
-	var $arr_themes = [];
-	var $arr_plugins = [];
-	var $arr_sites = [];
-	var $arr_sites_error = [];
-	var $server_ip_old = "";
-	var $server_ip_new = "";
-	var $arr_errors = [];
-	var $blog_id = "";
-	var $site_backup = "";
-	var $keep_title = "";
-	var $keep_language;
-	var $empty_plugins = "";
-	var $site_url = "";
-	var $new_url = "";
-	var $site_url_clean = "";
-	var $new_url_clean = "";
-	var $compare_site_url = "";
-	var $compare_site_key = "";
-	var $site_theme = "";
-	var $current_theme = "";
-	var $table_action = "";
-	var $table_prefix = "";
-	var $table_prefix_destination = "";
-	var $uploads_amount = 0;
-	var $compare_uri = "/wp-content/plugins/mf_site_manager/include/api/?type=compare";
-	var $echoed;
-	var $type;
-	var $is_multisite;
-	var $file_dir_from;
-	var $file_dir_to;
-	var $editor_block_parts = array('wp_global_styles', 'wp_template', 'wp_template_part');
-	var $footer_output;
-	var $development_regexp = "/development\.|dev\.|staging\.|test\./";
+	public $arr_core = [];
+	public $arr_themes = [];
+	public $arr_plugins = [];
+	public $arr_sites = [];
+	public $arr_sites_error = [];
+	public $server_ip_old = "";
+	public $server_ip_new = "";
+	public $arr_errors = [];
+	public $blog_id = "";
+	public $site_backup = "";
+	public $keep_title = "";
+	public $keep_language;
+	public $empty_plugins = "";
+	public $site_url = "";
+	public $new_url = "";
+	public $site_url_clean = "";
+	public $new_url_clean = "";
+	public $compare_site_url = "";
+	public $compare_site_key = "";
+	public $site_theme = "";
+	public $current_theme = "";
+	public $table_action = "";
+	public $table_prefix = "";
+	public $table_prefix_destination = "";
+	public $uploads_amount = 0;
+	public $compare_uri = "/wp-content/plugins/mf_site_manager/include/api/?type=compare";
+	public $echoed;
+	public $type;
+	public $is_multisite;
+	public $file_dir_from;
+	public $file_dir_to;
+	public $editor_block_parts = array('wp_global_styles', 'wp_template', 'wp_template_part');
+	public $footer_output;
+	public $development_regexp = "/development\.|dev\.|staging\.|test\./";
 
 	function __construct(){}
 
