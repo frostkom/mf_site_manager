@@ -3245,7 +3245,7 @@ class mf_site_manager
 
 	function get_server_ip()
 	{
-		$url = get_site_url()."/wp-content/plugins/mf_base/include/api/?type=my_ip";
+		$url = get_site_url()."/my_ip";
 
 		$this->server_ip_old = get_option('setting_site_manager_server_ip');
 		$this->server_ip_new = "";
